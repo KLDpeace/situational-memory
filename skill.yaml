@@ -1,0 +1,5 @@
+name: "memory-system"
+title: "情景记忆系统"
+description: "按情景文件夹组织记忆：动手前翻当前状态和教训，出错后先复盘再归类，历史只存每日记录一份正本。"
+category: "Work and knowledge"
+include_in_prompt: true
